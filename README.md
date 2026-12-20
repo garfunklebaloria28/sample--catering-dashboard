@@ -4,6 +4,8 @@ A practice data analysis project by Garfunkle, learning data analysis in Zagreb,
 
 > This project uses **sample data only**. It does not contain real company data.
 
+![Sample catering sales dashboard](dashboard.svg)
+
 ## What this dashboard shows
 
 - Bookings and revenue
@@ -26,3 +28,8 @@ I wanted to practise turning simple numbers into clear charts that help a cateri
 
 - Add more small practice projects with sample or public data
 - Keep learning and finish my data analytics certificate
+
+## Files
+
+- `dashboard.svg` — the dashboard picture above
+- `dashboard.py` — Python code that makes the dashboard picture
